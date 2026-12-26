@@ -1267,21 +1267,18 @@
 
 			"brokeIn": "Harmony 2.0.0"
 		},
-		{
-			"name": "Animal Sitter",
-			"author": "jwdred",
-			"id": "jwdred.AnimalSitter",
-			"nexus": 581,
-			"github": "jdusbabek/stardewvalley",
-
-			"brokeIn": "Stardew Valley 1.3.11"
-			/*
-			"unofficialUpdate": {
-				"version": "1.1.1-unofficial.6-strobe",
-				"url": "https://forums.stardewvalley.net/threads/unofficial-mod-updates.2096/post-42227"
-			},
-			*/
-		},
+     {
+         "name": "Animal Sitter",
+         "author": "jwdred",
+         "id": "jwdred.AnimalSitter",
+         "nexus": 581,
+         "github": "jdusbabek/stardewvalley",
+         "brokeIn": "Stardew Valley 1.3.11",
+         "unofficialUpdate": {
+             "version": "1.1.3-unofficial.6-strobe",
+             "url": "https://stardewvalley.net"
+         }
+     },
 		{
 			"name": "Animal Sitter LTS",
 			"author": "oliver",
@@ -1767,14 +1764,15 @@
 			"github": null
 		},
 		{
-			"name": "A Tapper's Dream, A Tree Overhaul",
-			"author": "Goldenrevolver",
-			"id": "ddde5195-8f85-4061-90cc-0d4fd5459358, Goldenrevolver.ATappersDream", // changed in 1.4.2-unofficial.1
+         "name": "A Tapper's Dream, A Tree Overhaul",
+         "author": "Goldenrevolver",
+         "id": "ddde5195-8f85-4061-90cc-0d4fd5459358, Goldenrevolver.ATappersDream", // changed in 1.4.2-unofficial.1
 			"nexus": 260,
-			"github": "Goldenrevolver/Stardew-Valley-Mods",
-
-			"brokeIn": "StardewValley 1.6.9"
-		},
+         "github": "Goldenrevolver/Stardew-Valley-Mods",
+         "brokeIn": "StardewValley 1.6.9",
+         "status": "workaround",
+			"summary": "use [Tree Overhaul Continued (1.6.9 and SVE Compatible)](#) instead"
+      },
 		{
 			"name": "AT & CP Interior Transfer, Farmhouse Interior Transfer", // manifest, Nexus
 			"author": "soramaru",
@@ -12487,13 +12485,14 @@
 			"nexus": 19124,
 			"github": null
 		},
-		{
-			"name": "Farm Computers Check Cellars",
-			"author": "Ian Rubin, ianr427",
-			"id": "ianr.FarmComputersCheckCellars",
-			"nexus": 19581,
-			"github": null
-		},
+        {
+            "name": "Farm Computers Check Cellars",
+            "author": "Ian Rubin, ianr427",
+            "id": "ianr.FarmComputersCheckCellars",
+            "nexus": 19581,
+            "github": null,
+            "brokeIn": "1.6"
+        },
 		{
 			"name": "Farmer Assistant, My Hud Suite",
 			"author": "Yeelean",
@@ -36368,6 +36367,13 @@
 			"nexus": 30639,
 			"github": "ProfeJavix/StardewValleyMods"
 		},
+      {
+         "name": "Tree Overhaul Continued (1.6.9 and SVE Compatible)",
+         "author": "RJohnDev",
+         "id": "RJohnDev.TreeOverhaulContinued",
+         "nexus": 57770,
+         "github": "github": "rj270387-maker/TreeOverhaulContinued"
+      },
 		{
 			"name": "Tree Shake Mod",
 			"author": "NCarigon",
