@@ -1267,23 +1267,18 @@
 
 			"brokeIn": "Harmony 2.0.0"
 		},
-		{
+     {
          "name": "Animal Sitter",
          "author": "jwdred",
          "id": "jwdred.AnimalSitter",
-			"nexus": 581,
+         "nexus": 581,
          "github": "jdusbabek/stardewvalley",
          "brokeIn": "Stardew Valley 1.3.11",
-         "status": "workaround",
-         "summary": "use [Animal Sitter Continued (SVE and Custom Farms)](#) instead"
-        },
-        {
-         "name": "Animal Sitter Continued (SVE and Custom Farms)",
-			"author": "RJohnDev",
-         "id": "RJohnDev.AnimalSitterContinued",
-         "nexus": 57746,
-         "github": "github": "rj270387-maker/AnimalSitterContinued"
-      },
+         "unofficialUpdate": {
+             "version": "1.1.3-unofficial.6-strobe",
+             "url": "https://stardewvalley.net"
+         }
+     },
 		{
 			"name": "Animal Sitter LTS",
 			"author": "oliver",
@@ -12493,17 +12488,11 @@
         {
             "name": "Farm Computers Check Cellars",
             "author": "Ian Rubin, ianr427",
-            "id": "ianr.FarmComputersCheckCellars, RJohnDev.FarmComputersCheckCellarsContinued",
+            "id": "ianr.FarmComputersCheckCellars",
             "nexus": 19581,
-            "github": "https://github.com/rj270387-maker/FarmComputersCheckCellarsContinued",
-            "brokeIn": "1.6",
-            "unofficialUpdate": 
-				{
-                "version": "1.1.0",
-                "url": "https://www.nexusmods.com/stardewvalley/mods/57821"
-            }
+            "github": null,
+            "brokeIn": "1.6"
         },
-
 		{
 			"name": "Farmer Assistant, My Hud Suite",
 			"author": "Yeelean",
