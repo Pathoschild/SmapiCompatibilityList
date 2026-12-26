@@ -12490,13 +12490,20 @@
 			"nexus": 19124,
 			"github": null
 		},
-		{
-			"name": "Farm Computers Check Cellars",
-			"author": "Ian Rubin, ianr427",
-			"id": "ianr.FarmComputersCheckCellars",
-			"nexus": 19581,
-			"github": null
-		},
+        {
+            "name": "Farm Computers Check Cellars",
+            "author": "Ian Rubin, ianr427",
+            "id": "ianr.FarmComputersCheckCellars, RJohnDev.FarmComputersCheckCellarsContinued",
+            "nexus": 19581,
+            "github": "https://github.com/rj270387-maker/FarmComputersCheckCellarsContinued",
+            "brokeIn": "1.6",
+            "unofficialUpdate": 
+				{
+                "version": "1.1.0",
+                "url": "https://www.nexusmods.com/stardewvalley/mods/57821"
+            }
+        },
+
 		{
 			"name": "Farmer Assistant, My Hud Suite",
 			"author": "Yeelean",
